@@ -11,6 +11,16 @@
 - [Widgets in Mods](Widgets-in-Mods)
 - [The plugin-kit Plugin](The-plugin-kit-Plugin)
 
-**More**
+**Mods**
+- [Hooks in Mods](Hooks-in-Mods)
+
+**Status line**
+- [Status Line](Status-Line)
+
+**Testing**
 - [Testing](Testing)
+- [Fixtures](Fixtures)
+
+**More**
+- [CLI](CLI)
 - [Contributing](Contributing)
