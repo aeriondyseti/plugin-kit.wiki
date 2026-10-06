@@ -22,5 +22,6 @@
 - [Fixtures](Fixtures)
 
 **More**
+- [Tooling](Tooling)
 - [CLI](CLI)
 - [Contributing](Contributing)

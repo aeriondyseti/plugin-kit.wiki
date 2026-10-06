@@ -33,6 +33,7 @@ The npm package is
 | A **status line** | `plugin-kit statusline`, or `/statusline` in code | [Status Line](Status-Line) |
 | Tests for any of the above | `/testing`, recorded fixtures, `claude plugin test` helpers | [Testing](Testing), [Fixtures](Fixtures) |
 
-Every command is on the [CLI](CLI) page.
+Starting, checking, type-checking in CI and releasing a plugin:
+[Tooling](Tooling). Every command is on the [CLI](CLI) page.
 
 Working on plugin-kit itself? See [Contributing](Contributing).
